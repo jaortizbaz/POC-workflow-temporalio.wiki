@@ -1,4 +1,3 @@
-# POC Temporal.io Python SDK
 The goal of this project is to create a POC workflow that uses the Temporal Python SDK.
 
 ## Using Temporal.io in the project
