@@ -1,4 +1,3 @@
-# Hello world
 This is the simplest project we can create in Temporal. 
 
 ## Components
