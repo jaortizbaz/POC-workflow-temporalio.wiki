@@ -1,4 +1,3 @@
-# SFTP
 These are the instructions to run an instance of an SFTP in localhost using Docker.
 
 ## Run the SFTP container
